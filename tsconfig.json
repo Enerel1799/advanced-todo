@@ -4,10 +4,22 @@
   "files": [],
   "references": [
     {
+      "path": "./libs/shadcn"
+    },
+    {
       "path": "./apps/todo-web-e2e"
     },
     {
       "path": "./apps/todo-web"
+    },
+    {
+      "path": "./libs/ui"
+    },
+    {
+      "path": "./apps/todo-service-e2e"
+    },
+    {
+      "path": "./apps/todo-service"
     }
   ]
 }

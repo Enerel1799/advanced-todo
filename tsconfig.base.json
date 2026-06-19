@@ -1,13 +1,14 @@
 {
   "compilerOptions": {
-    "composite": true,
+    "composite": true,           
     "declarationMap": true,
-    "emitDeclarationOnly": true,
+    "emitDeclarationOnly": true, 
     "importHelpers": true,
     "isolatedModules": true,
     "lib": ["es2022"],
     "module": "esnext",
-    "moduleResolution": "bundler",
+    "moduleResolution": "bundler", 
+    "allowImportingTsExtensions": true, 
     "noEmitOnError": true,
     "noFallthroughCasesInSwitch": true,
     "noImplicitOverride": true,
@@ -16,6 +17,17 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["@enerel-monorepo/source"]
+    "customConditions": ["@enerel-monorepo/source"],
+    "paths": {
+      "@enerel-monorepo/shadcn": ["./libs/shadcn/src/index.ts"],
+
+      "@enerel-monorepo/shadcn/utils": ["./libs/shadcn/src/lib/utils.ts"],
+
+      "@enerel-monorepo/shadcn/ui/*": ["./libs/shadcn/src/ui/*"],
+
+      "@enerel-monorepo/shadcn/lib/*": ["./libs/shadcn/src/lib/*"],
+
+      "@enerel-monorepo/shadcn/hooks/*": ["./libs/shadcn/src/hooks/*"]
+    }
   }
 }

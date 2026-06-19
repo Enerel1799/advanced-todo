@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "radix-nova",
+  "rsc": false,
+  "tsx": true,
+  "tailwind": {
+    "css": "apps/todo/todo-web/src/app/global.css",
+    "baseColor": "slate",
+    "cssVariables": true,
+    "prefix": ""
+  },
+  "aliases": {
+    "components": "@enerel-monorepo/shadcn",
+    "utils":      "@enerel-monorepo/shadcn/utils",
+    "ui":         "@enerel-monorepo/shadcn/ui/*",
+    "lib":        "@enerel-monorepo/shadcn/lib/*",
+    "hooks":      "@enerel-monorepo/shadcn/hooks/*"
+  },
+  "iconLibrary": "lucide"
+}

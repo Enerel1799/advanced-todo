@@ -1,8 +1,8 @@
 {
   "extends": "../../tsconfig.base.json",
   "compilerOptions": {
-    "jsx": "preserve",
-    "noEmit": true,
+    "jsx": "preserve",          
+    "noEmit": true,             
     "emitDeclarationOnly": false,
     "esModuleInterop": true,
     "resolveJsonModule": true,
@@ -11,17 +11,17 @@
     "allowSyntheticDefaultImports": true,
     "forceConsistentCasingInFileNames": true,
     "incremental": true,
-    "plugins": [
-      {
-        "name": "next"
-      }
-    ],
+    "plugins": [{ "name": "next" }],
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "@enerel-monorepo/ui": ["../../libs/ui/src/index.ts"],
+      "@enerel-monorepo/shadcn": ["../../libs/shadcn/src/index.ts"],
+      
     },
     "types": ["jest", "node"],
     "outDir": "dist",
-    "rootDir": "src",
+    "rootDir": "../../",
+    "rootDirs": ["./src", "../../libs/ui/src", "../../libs/shadcn/src"],
     "tsBuildInfoFile": "dist/tsconfig.tsbuildinfo"
   },
   "include": [
@@ -29,21 +29,12 @@
     "src/**/*.tsx",
     "src/**/*.js",
     "src/**/*.jsx",
-    "../../apps/todo-web/.next/types/**/*.ts",
-    "../../dist/apps/todo-web/.next/types/**/*.ts",
-    "next-env.d.ts"
+    "../../apps/todo-monorepo/.next/types/**/*.ts",
+    "../../dist/apps/todo-monorepo/.next/types/**/*.ts",
+    "next-env.d.ts",
+    "../../libs/shadcn/src"
   ],
-  "exclude": [
-    "out-tsc",
-    "dist",
-    "node_modules",
-    "jest.config.ts",
-    "jest.config.cts",
-    "src/**/*.spec.ts",
-    "src/**/*.test.ts",
-    ".next",
-    "eslint.config.js",
-    "eslint.config.cjs",
-    "eslint.config.mjs"
+  "references": [
+    { "path": "../../libs/shadcn" }  
   ]
 }

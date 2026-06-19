@@ -1,0 +1,26 @@
+{
+  "name": "@enerel-monorepo/todo-service-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@enerel-monorepo/todo-service"
+    ],
+    "targets": {
+      "e2e": {
+        "executor": "@nx/jest:jest",
+        "outputs": [
+          "{projectRoot}/test-output/jest/coverage"
+        ],
+        "options": {
+          "jestConfig": "apps/todo-service-e2e/jest.config.cts",
+          "passWithNoTests": true
+        },
+        "dependsOn": [
+          "@enerel-monorepo/todo-service:build",
+          "@enerel-monorepo/todo-service:serve"
+        ]
+      }
+    }
+  }
+}
